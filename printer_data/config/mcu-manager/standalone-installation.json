@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "root": "/home/pi/mcu-manager/ui",
+  "sites": [
+    "/etc/nginx/sites-available/mainsail"
+  ],
+  "backup": "/home/pi/mcu-manager-backups/standalone-20261222-224930-332930"
+}

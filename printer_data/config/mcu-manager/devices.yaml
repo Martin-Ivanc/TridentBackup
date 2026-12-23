@@ -1,0 +1,32 @@
+{
+  "devices": [
+    {
+      "confirmed_by_user": true,
+      "confirmed_profile": "btt_adxl345_v20_usb",
+      "detected_chip": "rp2040",
+      "id": "btt_adxl345",
+      "mcu_section": "mcu btt_adxl345",
+      "serial": "/dev/serial/by-id/usb-Klipper_rp2040_5044506120BB2B1C-if00",
+      "transport": "usb"
+    },
+    {
+      "can_interface": "can0",
+      "canbus_uuid": "875a06d67fc4",
+      "confirmed_by_user": true,
+      "confirmed_profile": "esoterical_bigtreetech_manta_m8p_v20_usb_can_bridge",
+      "detected_chip": "stm32h723xx",
+      "id": "mcu",
+      "mcu_section": "mcu",
+      "transport": "can"
+    },
+    {
+      "confirmed_by_user": true,
+      "confirmed_profile": "esoterical_usb_toolhead_afc_lite_for_boxturtle",
+      "detected_chip": "stm32h723xx",
+      "id": "unit0",
+      "mcu_section": "mcu unit0",
+      "serial": "/dev/serial/by-id/usb-Klipper_stm32h723xx_130009000D51333235363331-if00",
+      "transport": "usb"
+    }
+  ]
+}
